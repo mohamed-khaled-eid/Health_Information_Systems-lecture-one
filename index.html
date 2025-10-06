@@ -1,0 +1,1030 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تحليل وترجمة محتوى نظام المعلومات الصحية (تقسيم دقيق)</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.8;
+            margin: 40px;
+            background-color: #f8f9fa;
+            color: #343a40;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 30px;
+            background-color: #ffffff;
+            border-radius: 15px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+        }
+        h1 {
+            text-align: center;
+            color: #007bff;
+            border-bottom: 4px solid #007bff;
+            padding-bottom: 15px;
+            margin-bottom: 40px;
+            font-size: 2em;
+        }
+        .part {
+            margin-bottom: 50px;
+            padding: 25px;
+            border: 1px solid #e9ecef;
+            border-radius: 10px;
+            background-color: #f1f3f5;
+            position: relative;
+            page-break-inside: avoid; /* لمنع تقسيم الأجزاء عند الطباعة */
+        }
+        .part-header {
+            font-size: 1.3em;
+            font-weight: bold;
+            color: #28a745;
+            margin-bottom: 15px;
+            display: block;
+            border-bottom: 2px dashed #ced4da;
+            padding-bottom: 8px;
+        }
+        .original-text, .translation-text {
+            padding: 18px;
+            margin-top: 10px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            font-size: 1.1em;
+            white-space: pre-wrap; /* للحفاظ على تنسيق الأسطر */
+        }
+        .original-text {
+            background-color: #e9f7ff;
+            border-left: 6px solid #007bff;
+            direction: ltr;
+            text-align: left;
+            font-family: 'Consolas', 'Courier New', monospace;
+            color: #495057;
+        }
+        .translation-text {
+            background-color: #e6ffed;
+            border-right: 6px solid #28a745;
+            direction: rtl;
+            text-align: justify;
+            font-weight: 500;
+            color: #333;
+        }
+        .label {
+            font-weight: bold;
+            color: #6c757d;
+            margin-bottom: 5px;
+            display: block;
+        }
+        .copy-button {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            background-color: #17a2b8;
+            color: white;
+            border: none;
+            padding: 8px 15px;
+            text-align: center;
+            text-decoration: none;
+            display: inline-block;
+            font-size: 14px;
+            cursor: pointer;
+            border-radius: 5px;
+            transition: background-color 0.3s;
+        }
+        .copy-button:hover {
+            background-color: #138496;
+        }
+        .note {
+            text-align: center;
+            margin-top: 30px;
+            padding: 20px;
+            background-color: #fff3cd;
+            border-radius: 5px;
+            color: #856404;
+            font-weight: bold;
+            border: 1px solid #ffeeba;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>   ترجمة محتوي محاضرة الفصل الأول نظم المعلومات الادارية  </h1>
+
+        <p class="note">مقدمة في نظم المعلومات الادارية</p>
+
+        <div id="content">
+            <div class="part" id="part-1">
+                <span class="part-header">الجزء رقم (1):</span>
+                <button class="copy-button" onclick="copyPart('part-1')">نسخ</button>
+                <div class="original-text">
+— Health Information System
+Chapter 1
+Introduction to Information Systems
+Objectives
+• Understanding of the concepts of information systems
+• Diagram the information systems lifecycle and its process and critical issues
+Discuss why it is important to study and understand information systems.
+• Distinguish data from information and describe the characteristics used to evaluate
+ the value of data.
+Name the components of an information system and describe several system
+ characteristics.
+• List the components of a computer-based information system.
+WHAT IS AN INFORMATION SYSTEM?
+                </div>
+                <div class="translation-text">
+                    <span class="label">الترجمة:</span>
+                    — نظام المعلومات الصحية (Health Information System)<br>
+                    الفصل الأول<br>
+                    مقدمة إلى نظم المعلومات (Information Systems)<br>
+                    الأهداف<br>
+                    • فهم مفاهيم نظم المعلومات<br>
+                    • رسم تخطيطي لدورة حياة نظم المعلومات وعملياتها والقضايا الحرجة المتعلقة بها<br>
+                    مناقشة لماذا من المهم دراسة وفهم نظم المعلومات.<br>
+                    • التمييز بين البيانات (Data) والمعلومات (Information) ووصف الخصائص المستخدمة لتقييم قيمة البيانات.<br>
+                    تسمية مكونات نظام المعلومات ووصف العديد من خصائص النظام.<br>
+                    • سرد مكونات نظام المعلومات المعتمد على الحاسوب.<br>
+                    ما هو نظام المعلومات؟
+                </div>
+            </div>
+
+            <div class="part" id="part-2">
+                <span class="part-header">الجزء رقم (2):</span>
+                <button class="copy-button" onclick="copyPart('part-2')">نسخ</button>
+                <div class="original-text">
+An information system (IS) is a set of interrelated elements or components that collect
+ (input), manipulate (process), store, and disseminate (output) data and information, and
+ provide a corrective reaction (feedback mechanism) to meet an objective (see Figure 1).
+The feedback mechanism is the component that helps organizations achieve their goals, such
+ as increasing profits or improving customer service.
+                </div>
+                <div class="translation-text">
+                    <span class="label">الترجمة:</span>
+                    — نظام المعلومات (IS) هو مجموعة من العناصر أو المكونات المترابطة التي تقوم بجمع (إدخال - **Input**)، ومعالجة (**Process**)، وتخزين، ونشر (**Output**) البيانات والمعلومات، وتوفير رد فعل تصحيحي (آلية تغذية راجعة - **Feedback Mechanism**) لتحقيق هدف معين (انظر الشكل 1). تُعد آلية التغذية الراجعة هي المكون الذي يساعد المؤسسات على تحقيق أهدافها، مثل زيادة الأرباح أو تحسين خدمة العملاء.
+                </div>
+            </div>
+
+            <div class="part" id="part-3">
+                <span class="part-header">الجزء رقم (3):</span>
+                <button class="copy-button" onclick="copyPart('part-3')">نسخ</button>
+                <div class="original-text">
+• Input: In information systems, input is the activity of gathering and capturing raw
+data. In producing paychecks, for example, the number of hours every employee
+ works must be collected before paychecks can be calculated or printed.
+                </div>
+                <div class="translation-text">
+                    <span class="label">الترجمة:</span>
+                    — • **الإدخال (Input):** في نظم المعلومات، الإدخال هو نشاط جمع والتقاط البيانات الخام. عند إصدار شيكات الدفع، على سبيل المثال، يجب جمع عدد الساعات التي عملها كل موظف قبل أن يتم حساب شيكات الدفع أو طباعتها.
+                </div>
+            </div>
+
+            <div class="part" id="part-4">
+                <span class="part-header">الجزء رقم (4):</span>
+                <button class="copy-button" onclick="copyPart('part-4')">نسخ</button>
+                <div class="original-text">
+• Processing: In information systems, processing means converting or transforming
+ data into useful outputs. Processing can involve making calculations, comparing data
+ and taking alternative actions, and storing data for future use. Processing data into
+ useful information is critical in business settings. Processing can be done manually or
+ with computer assistance.
+                </div>
+                <div class="translation-text">
+                    <span class="label">الترجمة:</span>
+                    — • **المعالجة (Processing):** في نظم المعلومات، تعني المعالجة تحويل أو تغيير البيانات إلى مخرجات مفيدة. يمكن أن تتضمن المعالجة إجراء العمليات الحسابية، ومقارنة البيانات واتخاذ إجراءات بديلة، وتخزين البيانات للاستخدام المستقبلي. تعتبر معالجة البيانات وتحويلها إلى معلومات مفيدة أمرًا بالغ الأهمية في بيئات العمل. يمكن أن تتم المعالجة يدويًا أو بمساعدة الحاسوب.
+                </div>
+            </div>
+
+            <div class="part" id="part-5">
+                <span class="part-header">الجزء رقم (5):</span>
+                <button class="copy-button" onclick="copyPart('part-5')">نسخ</button>
+                <div class="original-text">
+In a payroll application, the number of hours each
+ employee worked must be converted into net, or take-home, pay. Other inputs often
+ include employee ID number and department. The processing can first involve
+ multiplying the number of hours worked by the employee's hourly pay rate to get
+ gross pay. If weekly hours worked exceed 40, overtime pay might also be included.
+ Then deductions-for example, federal and state taxes, contributions to insurance or
+ savings plans-are subtracted from gross pay to get net pay.
+                </div>
+                <div class="translation-text">
+                    <span class="label">الترجمة:</span>
+                    — في تطبيق كشوف المرتبات، يجب تحويل عدد الساعات التي عملها كل موظف إلى الأجر الصافي أو الأجر المخصص للاقتطاع. غالبًا ما تشمل المدخلات الأخرى رقم هوية الموظف والقسم. يمكن أن تتضمن المعالجة أولاً ضرب عدد الساعات التي عملها الموظف في معدل أجره بالساعة للحصول على الأجر الإجمالي. إذا تجاوزت ساعات العمل الأسبوعية 40 ساعة، قد يتم تضمين أجر العمل الإضافي أيضًا. ثم يتم طرح الاستقطاعات - على سبيل المثال، الضرائب الفيدرالية وضرائب الولاية، والاشتراكات في التأمين أو خطط التوفير - من الأجر الإجمالي للحصول على الأجر الصافي.
+                </div>
+            </div>
+
+            <div class="part" id="part-6">
+                <span class="part-header">الجزء رقم (6):</span>
+                <button class="copy-button" onclick="copyPart('part-6')">نسخ</button>
+                <div class="original-text">
+After these calculations
+ and comparisons are performed, the results are typically stored. Storage involves
+ keeping data and information available for future use, including output, discussed
+ next.
+                </div>
+                <div class="translation-text">
+                    <span class="label">الترجمة:</span>
+                    — بعد إجراء هذه الحسابات والمقارنات، يتم تخزين النتائج عادةً. يتضمن **التخزين (Storage)** الاحتفاظ بالبيانات والمعلومات متاحة للاستخدام المستقبلي، بما في ذلك الإخراج، والذي سيتم مناقشته لاحقًا.
+                </div>
+            </div>
+
+            <div class="part" id="part-7">
+                <span class="part-header">الجزء رقم (7):</span>
+                <button class="copy-button" onclick="copyPart('part-7')">نسخ</button>
+                <div class="original-text">
+• Output: In information systems, output involves producing useful information, usually
+ in the form of documents and reports. Outputs can include paychecks for employees,
+ reports for managers, and information supplied to stockholders, banks, government
+ agencies, and other groups.
+                </div>
+                <div class="translation-text">
+                    <span class="label">الترجمة:</span>
+                    — • **الإخراج (Output):** في نظم المعلومات، يتضمن الإخراج إنتاج معلومات مفيدة، تكون عادةً في شكل وثائق وتقارير. يمكن أن تشمل المخرجات شيكات الدفع للموظفين، وتقارير للمديرين، ومعلومات مقدمة لحاملي الأسهم والبنوك والوكالات الحكومية ومجموعات أخرى.
+                </div>
+            </div>
+
+            <div class="part" id="part-8">
+                <span class="part-header">الجزء رقم (8):</span>
+                <button class="copy-button" onclick="copyPart('part-8')">نسخ</button>
+                <div class="original-text">
+In some cases, output from one system can become input
+ for another. For example, output from a system that processes sales orders can be
+ used as input to a customer billing system.
+                </div>
+                <div class="translation-text">
+                    <span class="label">الترجمة:</span>
+                    — في بعض الحالات، يمكن أن يصبح الإخراج من نظام ما إدخالاً لنظام آخر. على سبيل المثال، يمكن استخدام الإخراج من نظام يعالج طلبات المبيعات كإدخال لنظام فواتير العملاء.
+                </div>
+            </div>
+
+            <div class="part" id="part-9">
+                <span class="part-header">الجزء رقم (9):</span>
+                <button class="copy-button" onclick="copyPart('part-9')">نسخ</button>
+                <div class="original-text">
+• Feedback: In information systems, feedback is information from the system that is
+ used to make changes to input or processing activities. For example, errors or
+ problems might make it necessary to correct input data or change a process.
+Consider
+ a payroll example. Perhaps the number of hours an employee worked was entered as
+ 400 instead of 40. Fortunately, most information systems check to make sure that
+ data falls within certain ranges.
+                </div>
+                <div class="translation-text">
+                    <span class="label">الترجمة:</span>
+                    — • **التغذية الراجعة (Feedback):** في نظم المعلومات، التغذية الراجعة هي معلومات من النظام تُستخدم لإجراء تغييرات على أنشطة الإدخال أو المعالجة. على سبيل المثال، قد تجعل الأخطاء أو المشكلات من الضروري تصحيح بيانات الإدخال أو تغيير عملية ما. لنتأمل مثال كشوف المرتبات. ربما تم إدخال عدد ساعات عمل الموظف على أنه 400 بدلاً من 40. لحسن الحظ، تتحقق معظم نظم المعلومات للتأكد من أن البيانات تقع ضمن نطاقات معينة.
+                </div>
+            </div>
+
+            <div class="part" id="part-10">
+                <span class="part-header">الجزء رقم (10):</span>
+                <button class="copy-button" onclick="copyPart('part-10')">نسخ</button>
+                <div class="original-text">
+Feedback is also important for managers and decision
+ makers. For example, a furniture maker could use a computerized feedback system to
+ link its suppliers and plants. The output from an information system might indicate
+ that inventory levels for mahogany and oak are getting low-a potential problem.
+                </div>
+                <div class="translation-text">
+                    <span class="label">الترجمة:</span>
+                    — التغذية الراجعة مهمة أيضًا للمديرين ومتخذي القرار. على سبيل المثال، يمكن لشركة تصنيع الأثاث استخدام نظام تغذية راجعة محوسب لربط مورديها ومصانعها. قد يشير الإخراج من نظام معلومات إلى أن مستويات المخزون لخشب الماهوجني والبلوط بدأت في الانخفاض - وهي مشكلة محتملة.
+                </div>
+            </div>
+
+            <div class="part" id="part-11">
+                <span class="part-header">الجزء رقم (11):</span>
+                <button class="copy-button" onclick="copyPart('part-11')">نسخ</button>
+                <div class="original-text">
+Manual and Computerized Information Systems
+An information system can be manual or computerized. For example, some investment
+ analysts manually draw charts and trend lines to assist them in making investment decisions.
+                </div>
+                <div class="translation-text">
+                    <span class="label">الترجمة:</span>
+                    — نظم المعلومات اليدوية والمحوسبة<br>
+                    يمكن أن يكون نظام المعلومات يدويًا أو محوسبًا. على سبيل المثال، يقوم بعض محللي الاستثمار يدويًا برسم المخططات وخطوط الاتجاه لمساعدتهم في اتخاذ قرارات الاستثمار.
+                </div>
+            </div>
+
+            <div class="part" id="part-12">
+                <span class="part-header">الجزء رقم (12):</span>
+                <button class="copy-button" onclick="copyPart('part-12')">نسخ</button>
+                <div class="original-text">
+Tracking data on stock prices (input) over the last few months or years, these analysts
+ develop patterns on graph paper (processing) that help them determine what stock prices are
+ likely to do in the next few days or weeks (output).
+                </div>
+                <div class="translation-text">
+                    <span class="label">الترجمة:</span>
+                    — بتتبع البيانات حول أسعار الأسهم (إدخال) على مدى الأشهر أو السنوات القليلة الماضية، يطور هؤلاء المحللون أنماطًا على ورق الرسم البياني (معالجة) تساعدهم في تحديد ما من المحتمل أن تفعله أسعار الأسهم في الأيام أو الأسابيع القليلة القادمة (إخراج).
+                </div>
+            </div>
+
+            <div class="part" id="part-13">
+                <span class="part-header">الجزء رقم (13):</span>
+                <button class="copy-button" onclick="copyPart('part-13')">نسخ</button>
+                <div class="original-text">
+Computer-Based Information Systems
+A computer-based information system (CBIS) is a single set of hardware, software, databases,
+ telecommunications, people, and procedures that are configured to collect, manipulate,
+ store, and process data into information.
+                </div>
+                <div class="translation-text">
+                    <span class="label">الترجمة:</span>
+                    — نظم المعلومات المعتمدة على الحاسوب<br>
+                    **نظام المعلومات المعتمد على الحاسوب (CBIS)** هو مجموعة واحدة من **المكونات المادية (Hardware)**، و**البرمجيات (Software)**، و**قواعد البيانات (Databases)**، و**الاتصالات السلكية واللاسلكية (Telecommunications)**، والأفراد، والإجراءات التي يتم تهيئتها لجمع البيانات ومعالجتها وتخزينها وتحويلها إلى معلومات.
+                </div>
+            </div>
+
+            <div class="part" id="part-14">
+                <span class="part-header">الجزء رقم (14):</span>
+                <button class="copy-button" onclick="copyPart('part-14')">نسخ</button>
+                <div class="original-text">
+Some new cars and home appliances include
+ computer hardware, software, databases, and even telecommunications to control their
+ operations and make them more useful. This is often called embedded, pervasive, or
+ ubiquitous computing.
+                </div>
+                <div class="translation-text">
+                    <span class="label">الترجمة:</span>
+                    — تتضمن بعض السيارات والأجهزة المنزلية الجديدة مكونات حاسوبية مادية، وبرمجيات، وقواعد بيانات، وحتى اتصالات سلكية ولاسلكية للتحكم في عملياتها وجعلها أكثر فائدة. يُطلق على هذا غالبًا الحوسبة المضمنة، أو المنتشرة، أو الشاملة (embedded, pervasive, or ubiquitous computing).
+                </div>
+            </div>
+
+            <div class="part" id="part-15">
+                <span class="part-header">الجزء رقم (15):</span>
+                <button class="copy-button" onclick="copyPart('part-15')">نسخ</button>
+                <div class="original-text">
+The components of a CBIS are illustrated in Figure 2, Information technology (IT) refers to
+ hardware, software, databases, and telecommunications. A business's technology
+ infrastructure includes all the hardware, software, databases, telecommunications, people,
+ and procedures that are configured to collect, manipulate, store, and process data into
+ information. The technology infrastructure is a set of shared IS resources that form the
+ foundation of each computer-based information system.
+                </div>
+                <div class="translation-text">
+                    <span class="label">الترجمة:</span>
+                    — يتم توضيح مكونات نظام المعلومات المعتمد على الحاسوب (CBIS) في الشكل 2، وتشير **تكنولوجيا المعلومات (Information Technology - IT)** إلى المكونات المادية، والبرمجيات، وقواعد البيانات، والاتصالات السلكية واللاسلكية. تشمل **البنية التحتية التكنولوجية (Technology Infrastructure)** للأعمال جميع المكونات المادية، والبرمجيات، وقواعد البيانات، والاتصالات السلكية واللاسلكية، والأفراد، والإجراءات التي يتم تهيئتها لجمع البيانات ومعالجتها وتخزينها وتحويلها إلى معلومات. البنية التحتية التكنولوجية هي مجموعة من موارد نظم المعلومات المشتركة التي تشكل أساس كل نظام معلومات معتمد على الحاسوب.
+                </div>
+            </div>
+
+            <div class="part" id="part-16">
+                <span class="part-header">الجزء رقم (16):</span>
+                <button class="copy-button" onclick="copyPart('part-16')">نسخ</button>
+                <div class="original-text">
+• Hardware consists of computer equipment used to perform input, processing, and
+ output activities.
+                </div>
+                <div class="translation-text">
+                    <span class="label">الترجمة:</span>
+                    — • **المكونات المادية (Hardware)** تتكون من معدات الحاسوب المستخدمة لأداء أنشطة الإدخال والمعالجة والإخراج.
+                </div>
+            </div>
+
+            <div class="part" id="part-17">
+                <span class="part-header">الجزء رقم (17):</span>
+                <button class="copy-button" onclick="copyPart('part-17')">نسخ</button>
+                <div class="original-text">
+Software consists of the computer programs that govern the operation of the
+ computer. These programs allow a computer to process payroll, send bills to
+ customers, and provide managers with information to increase profits, reduce costs,
+ and provide better customer service. With software, people can work anytime at any
+ place.
+                </div>
+                <div class="translation-text">
+                    <span class="label">الترجمة:</span>
+                    — تتكون **البرمجيات (Software)** من برامج الحاسوب التي تحكم تشغيل الحاسوب. تسمح هذه البرامج للحاسوب بمعالجة كشوف المرتبات، وإرسال الفواتير إلى العملاء، وتزويد المديرين بالمعلومات لزيادة الأرباح، وتقليل التكاليف، وتقديم خدمة عملاء أفضل. باستخدام البرمجيات، يمكن للأفراد العمل في أي وقت وفي أي مكان.
+                </div>
+            </div>
+
+            <div class="part" id="part-18">
+                <span class="part-header">الجزء رقم (18):</span>
+                <button class="copy-button" onclick="copyPart('part-18')">نسخ</button>
+                <div class="original-text">
+• Database is an organized collection of facts and information, typically consisting of
+ two or more related data files. An organization's database can contain facts and information on
+ customers, employees, inventory, competitors' sales, online purchases, and much
+ more.
+                </div>
+                <div class="translation-text">
+                    <span class="label">الترجمة:</span>
+                    — • **قاعدة البيانات (Database)** هي مجموعة منظمة من الحقائق والمعلومات، وتتكون عادةً من ملفي بيانات أو أكثر تكون مترابطة. يمكن أن تحتوي قاعدة بيانات المؤسسة على حقائق ومعلومات حول العملاء والموظفين والمخزون ومبيعات المنافسين والمشتريات عبر الإنترنت وغير ذلك الكثير.
+                </div>
+            </div>
+
+            <div class="part" id="part-19">
+                <span class="part-header">الجزء رقم (19):</span>
+                <button class="copy-button" onclick="copyPart('part-19')">نسخ</button>
+                <div class="original-text">
+• Telecommunications is the electronic transmission of signals for communications,
+ which enables organizations to carry out their processes and tasks through effective
+ computer networks.
+                </div>
+                <div class="translation-text">
+                    <span class="label">الترجمة:</span>
+                    — • **الاتصالات السلكية واللاسلكية (Telecommunications)** هي النقل الإلكتروني للإشارات لأغراض الاتصالات، مما يمكّن المؤسسات من تنفيذ عملياتها ومهامها من خلال **شبكات حاسوبية (Computer Networks)** فعالة.
+                </div>
+            </div>
+
+            <div class="part" id="part-20">
+                <span class="part-header">الجزء رقم (20):</span>
+                <button class="copy-button" onclick="copyPart('part-20')">نسخ</button>
+                <div class="original-text">
+• Networks connect computers and equipment in a building, around the country, or
+ around the world to enable electronic communication. Investment firms can use
+ wireless networks to connect thousands of investors with brokers or traders.
+                </div>
+                <div class="translation-text">
+                    <span class="label">الترجمة:</span>
+                    — • **الشبكات (Networks)** تربط أجهزة الحاسوب والمعدات في مبنى، أو في جميع أنحاء البلاد، أو حول العالم لتمكين الاتصال الإلكتروني. يمكن لشركات الاستثمار استخدام الشبكات اللاسلكية لربط آلاف المستثمرين بالوسطاء أو المتداولين.
+                </div>
+            </div>
+
+            <div class="part" id="part-21">
+                <span class="part-header">الجزء رقم (21):</span>
+                <button class="copy-button" onclick="copyPart('part-21')">نسخ</button>
+                <div class="original-text">
+Many
+ hotels use wireless telecommunications to allow guests to connect to the Internet,
+ retrieve voice messages, and exchange e-mail without plugging their computers or
+ mobile devices into an Internet connector. Internet is the world's largest computer
+ network, consisting of thousands of interconnected networks, all freely exchanging
+ information.
+                </div>
+                <div class="translation-text">
+                    <span class="label">الترجمة:</span>
+                    — تستخدم العديد من الفنادق الاتصالات اللاسلكية للسماح للضيوف بالاتصال بـ **الإنترنت (Internet)**، واسترجاع الرسائل الصوتية، وتبادل البريد الإلكتروني دون توصيل أجهزة الحاسوب أو الأجهزة المحمولة الخاصة بهم بموصل إنترنت. الإنترنت هي أكبر شبكة حاسوبية في العالم، وتتكون من آلاف الشبكات المترابطة، والتي تتبادل جميعها المعلومات بحرية.
+                </div>
+            </div>
+
+            <div class="part" id="part-22">
+                <span class="part-header">الجزء رقم (22):</span>
+                <button class="copy-button" onclick="copyPart('part-22')">نسخ</button>
+                <div class="original-text">
+Research firms, colleges, universities, high schools, and businesses are
+ just a few examples of organizations using the Internet. People use the Internet
+ wherever they are to research information.
+                </div>
+                <div class="translation-text">
+                    <span class="label">الترجمة:</span>
+                    — شركات الأبحاث والكليات والجامعات والمدارس الثانوية والشركات ليست سوى أمثلة قليلة للمؤسسات التي تستخدم الإنترنت. يستخدم الأفراد الإنترنت أينما كانوا للبحث عن المعلومات.
+                </div>
+            </div>
+
+            <div class="part" id="part-23">
+                <span class="part-header">الجزء رقم (23):</span>
+                <button class="copy-button" onclick="copyPart('part-23')">نسخ</button>
+                <div class="original-text">
+• People can be the most important element in most computer-based information
+ systems. They make the difference between success and failure for most
+ organizations. Information systems personnel include all the people who manage, run,
+ program, and maintain the system. Large banks can hire IS personnel to speed the
+ development of computer-related projects.
+                </div>
+                <div class="translation-text">
+                    <span class="label">الترجمة:</span>
+                    — • **الأفراد (People)** يمكن أن يكونوا العنصر الأكثر أهمية في معظم نظم المعلومات المعتمدة على الحاسوب. إنهم يصنعون الفارق بين النجاح والفشل لمعظم المؤسسات. يشمل **موظفو نظم المعلومات (Information Systems personnel)** جميع الأشخاص الذين يديرون النظام ويشغلونه ويبرمجونه ويحافظون عليه. يمكن للبنوك الكبيرة توظيف موظفي نظم المعلومات لتسريع تطوير المشاريع المتعلقة بالحاسوب.
+                </div>
+            </div>
+
+            <div class="part" id="part-24">
+                <span class="part-header">الجزء رقم (24):</span>
+                <button class="copy-button" onclick="copyPart('part-24')">نسخ</button>
+                <div class="original-text">
+Users are people who work with
+ information systems to get results. Users include financial executives, marketing
+ representatives, manufacturing operators, and many others. Certain computer users
+ are also IS personnel.
+                </div>
+                <div class="translation-text">
+                    <span class="label">الترجمة:</span>
+                    — **المستخدمون (Users)** هم الأشخاص الذين يعملون مع نظم المعلومات للحصول على النتائج. يشمل المستخدمون المديرين التنفيذيين الماليين، وممثلي التسويق، ومشغلي التصنيع، وغيرهم الكثير. بعض مستخدمي الحاسوب هم أيضًا من موظفي نظم المعلومات.
+                </div>
+            </div>
+
+            <div class="part" id="part-25">
+                <span class="part-header">الجزء رقم (25):</span>
+                <button class="copy-button" onclick="copyPart('part-25')">نسخ</button>
+                <div class="original-text">
+• Procedures include the strategies, policies, methods, and rules for using the CBIS,
+ including the operation, maintenance, and security of the computer. For example,
+ some procedures describe when each program should be run.
+                </div>
+                <div class="translation-text">
+                    <span class="label">الترجمة:</span>
+                    — • **الإجراءات (Procedures)** تشمل الاستراتيجيات، والسياسات، والأساليب، والقواعد لاستخدام نظام المعلومات المعتمد على الحاسوب (CBIS)، بما في ذلك تشغيل الحاسوب وصيانته وأمنه. على سبيل المثال، تصف بعض الإجراءات متى يجب تشغيل كل برنامج.
+                </div>
+            </div>
+
+            <div class="part" id="part-26">
+                <span class="part-header">الجزء رقم (26):</span>
+                <button class="copy-button" onclick="copyPart('part-26')">نسخ</button>
+                <div class="original-text">
+Others describe who can
+ access facts in the database or what to do if a disaster, such as a fire, earthquake, or
+ hurricane, renders the CBIS unusable. Good procedures can help companies take
+ advantage of new opportunities and avoid potential disasters. Poorly developed and
+ inadequately implemented procedures, however, can cause people to waste their
+ time on useless rules or result in inadequate responses to disasters, such as hurricanes
+ or tornadoes.
+                </div>
+                <div class="translation-text">
+                    <span class="label">الترجمة:</span>
+                    — تصف إجراءات أخرى من يمكنه الوصول إلى الحقائق في قاعدة البيانات أو ما يجب فعله إذا تسببت كارثة، مثل حريق، أو زلزال، أو إعصار، في جعل نظام المعلومات المعتمد على الحاسوب (CBIS) غير قابل للاستخدام. يمكن للإجراءات الجيدة أن تساعد الشركات على الاستفادة من الفرص الجديدة وتجنب الكوارث المحتملة. ومع ذلك، فإن الإجراءات التي تم تطويرها بشكل سيئ وتنفيذها بشكل غير كافٍ يمكن أن تتسبب في إضاعة الناس لوقتهم على قواعد غير مجدية أو تؤدي إلى استجابات غير كافية للكوارث، مثل الأعاصير أو الزوابع.
+                </div>
+            </div>
+
+            <div class="part" id="part-27">
+                <span class="part-header">الجزء رقم (27):</span>
+                <button class="copy-button" onclick="copyPart('part-27')">نسخ</button>
+                <div class="original-text">
+SYSTEMS DEVELOPMENT
+Systems development is the activity of creating or modifying business systems. Systems
+ development projects can range from small to very large and are conducted in fields as
+ diverse as stock analysis and video game development. Some systems development efforts are
+ a huge success.
+                </div>
+                <div class="translation-text">
+                    <span class="label">الترجمة:</span>
+                    — **تطوير النظم (Systems Development)**<br>
+                    تطوير النظم هو نشاط إنشاء أو تعديل أنظمة الأعمال. يمكن أن تتراوح مشاريع تطوير النظم من صغيرة إلى كبيرة جدًا ويتم إجراؤها في مجالات متنوعة مثل تحليل الأسهم وتطوير ألعاب الفيديو. بعض جهود تطوير النظم تحقق نجاحًا كبيرًا.
+                </div>
+            </div>
+
+            <div class="part" id="part-28">
+                <span class="part-header">الجزء رقم (28):</span>
+                <button class="copy-button" onclick="copyPart('part-28')">نسخ</button>
+                <div class="original-text">
+People inside a company can develop systems, or companies can use outsourcing, hiring an
+ outside company to perform some or all of a systems development project. Outsourcing
+ allows a company to focus on what it does best and delegate other functions to companies
+ with expertise in systems development. Outsourcing, however, is not the best alternative for
+ all companies.
+                </div>
+                <div class="translation-text">
+                    <span class="label">الترجمة:</span>
+                    — يمكن للأفراد داخل الشركة تطوير الأنظمة، أو يمكن للشركات استخدام **الاستعانة بمصادر خارجية (Outsourcing)**، وهو توظيف شركة خارجية لأداء جزء من مشروع تطوير النظم أو كله. يسمح الاستعانة بمصادر خارجية للشركة بالتركيز على ما تتقنه وتفويض الوظائف الأخرى لشركات لديها خبرة في تطوير النظم. ومع ذلك، فإن الاستعانة بمصادر خارجية ليست الخيار الأفضل لجميع الشركات.
+                </div>
+            </div>
+
+            <div class="part" id="part-29">
+                <span class="part-header">الجزء رقم (29):</span>
+                <button class="copy-button" onclick="copyPart('part-29')">نسخ</button>
+                <div class="original-text">
+Developing information systems to meet business needs is highly complex and
+ difficult-so much so that it is common for IS projects to overrun budgets and exceed
+ scheduled completion dates. One strategy for improving the results of a systems development
+ project is to divide it into several steps, each with a well-defined goal and set of tasks to
+ accomplish (see Figure 3). These steps are
+ summarized next.
+                </div>
+                <div class="translation-text">
+                    <span class="label">الترجمة:</span>
+                    — إن تطوير نظم المعلومات لتلبية احتياجات الأعمال أمر معقد وصعب للغاية - لدرجة أنه من الشائع أن تتجاوز مشاريع نظم المعلومات الميزانيات وتتخطى تواريخ الإكمال المجدولة. تتمثل إحدى استراتيجيات تحسين نتائج مشروع تطوير النظم في تقسيمه إلى عدة خطوات، لكل منها هدف محدد جيدًا ومجموعة من المهام لإنجازها (انظر الشكل 3). يتم تلخيص هذه الخطوات في الفقرة التالية.
+                </div>
+            </div>
+
+            <div class="part" id="part-30">
+                <span class="part-header">الجزء رقم (30):</span>
+                <button class="copy-button" onclick="copyPart('part-30')">نسخ</button>
+                <div class="original-text">
+Systems Investigation and Analysis
+The first two steps of systems development are
+ systems investigation and analysis. The goal of
+ the systems investigation is to gain a clear
+ understanding of the problem to be solved or
+ opportunity to be addressed. After an
+ organization understands the problem, the next
+ question is, "Is the problem worth solving?" Given that organizations have limited
+ resources-people and money-this
+ question
+ deserves careful consideration. If the decision
+ is to continue with the solution, the next step,
+ systems analysis, defines the problems and
+ opportunities of the existing system. During
+ systems investigation and analysis, as well as
+ design maintenance and review, discussed
+ next, the project must have the complete
+ support of top-level managers and focus on
+ developing systems that achieve business goals.
+                </div>
+                <div class="translation-text">
+                    <span class="label">الترجمة:</span>
+                    — **تحقيق وتحليل النظم (Systems Investigation and Analysis)**<br>
+                    الخطوتان الأوليان لتطوير النظم هما **تحقيق النظم (Systems Investigation)** و**تحليل النظم (Systems Analysis)**. الهدف من تحقيق النظم هو اكتساب فهم واضح للمشكلة التي يجب حلها أو الفرصة التي يجب معالجتها. بعد أن تفهم المؤسسة المشكلة، يكون السؤال التالي هو: "هل تستحق المشكلة الحل؟" نظرًا لأن المؤسسات لديها موارد محدودة - أفراد وأموال - فإن هذا السؤال يستحق دراسة متأنية. إذا كان القرار هو المتابعة بالحل، فإن الخطوة التالية، تحليل النظم، تحدد مشاكل وفرص النظام الحالي. أثناء تحقيق وتحليل النظم، وكذلك التصميم والصيانة والمراجعة، التي ستتم مناقشتها لاحقًا، يجب أن يحظى المشروع بالدعم الكامل من المديرين رفيعي المستوى ويركز على تطوير أنظمة تحقق أهداف العمل.
+                </div>
+            </div>
+
+            <div class="part" id="part-31">
+                <span class="part-header">الجزء رقم (31):</span>
+                <button class="copy-button" onclick="copyPart('part-31')">نسخ</button>
+                <div class="original-text">
+Systems Design, Implementation, and Maintenance and Review
+Systems design determines how the new system will work to meet the business needs defined
+ during systems analysis.
+                </div>
+                <div class="translation-text">
+                    <span class="label">الترجمة:</span>
+                    — **تصميم النظم، التنفيذ، والصيانة والمراجعة (Systems Design, Implementation, and Maintenance and Review)**<br>
+                    **تصميم النظم (Systems Design)** يحدد كيفية عمل النظام الجديد لتلبية احتياجات العمل المحددة أثناء تحليل النظم.
+                </div>
+            </div>
+
+            <div class="part" id="part-32">
+                <span class="part-header">الجزء رقم (32):</span>
+                <button class="copy-button" onclick="copyPart('part-32')">نسخ</button>
+                <div class="original-text">
+Systems implementation involves creating or acquiring the various
+ system components (hardware, software, databases, etc.) defined in the design step,
+ assembling them, and putting the new system into operation.
+                </div>
+                <div class="translation-text">
+                    <span class="label">الترجمة:</span>
+                    — **تنفيذ النظم (Systems Implementation)** يتضمن إنشاء أو اقتناء مكونات النظام المختلفة (المكونات المادية، البرمجيات، قواعد البيانات، إلخ) المحددة في خطوة التصميم، وتجميعها، ووضع النظام الجديد قيد التشغيل.
+                </div>
+            </div>
+
+            <div class="part" id="part-33">
+                <span class="part-header">الجزء رقم (33):</span>
+                <button class="copy-button" onclick="copyPart('part-33')">نسخ</button>
+                <div class="original-text">
+The purpose of systems
+ maintenance and review is to check and modify the system so that it continues to meet
+ changing business needs. Increasingly, companies are hiring outside companies to do their
+ design, implementation, maintenance, and review functions.
+                </div>
+                <div class="translation-text">
+                    <span class="label">الترجمة:</span>
+                    — الغرض من **صيانة ومراجعة النظم (Systems Maintenance and Review)** هو فحص النظام وتعديله بحيث يستمر في تلبية احتياجات العمل المتغيرة. تتجه الشركات بشكل متزايد إلى توظيف شركات خارجية للقيام بوظائف التصميم والتنفيذ والصيانة والمراجعة الخاصة بها.
+                </div>
+            </div>
+
+            <div class="part" id="part-34">
+                <span class="part-header">الجزء رقم (34):</span>
+                <button class="copy-button" onclick="copyPart('part-34')">نسخ</button>
+                <div class="original-text">
+Computer and Information Systems Literacy
+Whatever your college major or career path, understanding computers and information
+ systems will help you cope, adapt, and prosper in this challenging environment. Knowledge of
+ information systems will help you make a significant contribution on the job. It will also help
+ you advance in your chosen career or field.
+                </div>
+                <div class="translation-text">
+                    <span class="label">الترجمة:</span>
+                    — **الإلمام بالحاسوب ونظم المعلومات (Computer and Information Systems Literacy)**<br>
+                    مهما كان تخصصك الجامعي أو مسارك المهني، فإن فهم أجهزة الحاسوب ونظم المعلومات سيساعدك على التكيف والازدهار في هذه البيئة الصعبة. ستساعدك المعرفة بنظم المعلومات على تقديم مساهمة كبيرة في العمل. كما ستساعدك على التقدم في مسيرتك المهنية أو مجالك المختار.
+                </div>
+            </div>
+
+            <div class="part" id="part-35">
+                <span class="part-header">الجزء رقم (35):</span>
+                <button class="copy-button" onclick="copyPart('part-35')">نسخ</button>
+                <div class="original-text">
+Managers are expected to identify opportunities
+ to implement information systems to improve their business. They are also expected to lead
+ IS projects in their areas of expertise. To meet these personal and organizational goals, you
+ must acquire both computer literacy and information systems literacy.
+                </div>
+                <div class="translation-text">
+                    <span class="label">الترجمة:</span>
+                    — يُتوقع من المديرين تحديد الفرص لتطبيق نظم المعلومات لتحسين أعمالهم. كما يُتوقع منهم قيادة مشاريع نظم المعلومات في مجالات خبرتهم. لتحقيق هذه الأهداف الشخصية والتنظيمية، يجب عليك اكتساب كل من **الإلمام بالحاسوب (Computer Literacy)** و**الإلمام بنظم المعلومات (Information Systems Literacy)**.
+                </div>
+            </div>
+
+            <div class="part" id="part-36">
+                <span class="part-header">الجزء رقم (36):</span>
+                <button class="copy-button" onclick="copyPart('part-36')">نسخ</button>
+                <div class="original-text">
+Computer literacy is knowledge of computer systems and equipment and the ways they
+ function. It stresses equipment and devices (hardware), programs and instructions (software),
+ databases, and telecommunications.
+                </div>
+                <div class="translation-text">
+                    <span class="label">الترجمة:</span>
+                    — الإلمام بالحاسوب هو معرفة أنظمة ومعدات الحاسوب والطرق التي تعمل بها. يركز على المعدات والأجهزة (المكونات المادية)، والبرامج والتعليمات (البرمجيات)، وقواعد البيانات، والاتصالات السلكية واللاسلكية.
+                </div>
+            </div>
+
+            <div class="part" id="part-37">
+                <span class="part-header">الجزء رقم (37):</span>
+                <button class="copy-button" onclick="copyPart('part-37')">نسخ</button>
+                <div class="original-text">
+Information systems literacy goes beyond knowing the
+ fundamentals of computer systems and equipment. Information systems literacy is the
+ knowledge of how data and information are used by individuals, groups, and organizations. It
+ includes knowledge of computer technology and the broader range of information systems.
+ Most important, however, it encompasses how and why this technology is applied in business.
+                </div>
+                <div class="translation-text">
+                    <span class="label">الترجمة:</span>
+                    — يتجاوز الإلمام بنظم المعلومات معرفة أساسيات أنظمة ومعدات الحاسوب. الإلمام بنظم المعلومات هو معرفة كيف يتم استخدام البيانات والمعلومات من قبل الأفراد والمجموعات والمؤسسات. إنه يشمل المعرفة بتكنولوجيا الحاسوب والنطاق الأوسع لنظم المعلومات. والأهم من ذلك، أنه يشمل كيف ولماذا يتم تطبيق هذه التكنولوجيا في الأعمال التجارية.
+                </div>
+            </div>
+
+            <div class="part" id="part-38">
+                <span class="part-header">الجزء رقم (38):</span>
+                <button class="copy-button" onclick="copyPart('part-38')">نسخ</button>
+                <div class="original-text">
+Knowing about various types of hardware and software is an example of computer literacy.
+ Knowing how to use hardware and software to increase profits, cut costs, improve
+ productivity, and increase customer satisfaction is an example of information systems
+ literacy.
+                </div>
+                <div class="translation-text">
+                    <span class="label">الترجمة:</span>
+                    — إن المعرفة بأنواع مختلفة من المكونات المادية والبرمجيات هي مثال على الإلمام بالحاسوب. إن معرفة كيفية استخدام المكونات المادية والبرمجيات لزيادة الأرباح، وخفض التكاليف، وتحسين الإنتاجية، وزيادة رضا العملاء هي مثال على الإلمام بنظم المعلومات.
+                </div>
+            </div>
+
+            <div class="part" id="part-39">
+                <span class="part-header">الجزء رقم (39):</span>
+                <button class="copy-button" onclick="copyPart('part-39')">نسخ</button>
+                <div class="original-text">
+Information systems literacy can involve recognizing how and why people (managers,
+ employees, stockholders, and others) use information systems; being familiar with
+ organizations, decision-making approaches, management levels, and information needs; and
+ understanding how organizations can use computers and information systems to achieve their
+ goals.
+                </div>
+                <div class="translation-text">
+                    <span class="label">الترجمة:</span>
+                    — يمكن أن يتضمن الإلمام بنظم المعلومات إدراك كيف ولماذا يستخدم الأشخاص (المديرون، الموظفون، حملة الأسهم، وغيرهم) نظم المعلومات؛ والاطلاع على المؤسسات، وأساليب اتخاذ القرار، والمستويات الإدارية، واحتياجات المعلومات؛ وفهم كيف يمكن للمؤسسات استخدام أجهزة الحاسوب ونظم المعلومات لتحقيق أهدافها.
+                </div>
+            </div>
+
+            <div class="part" id="part-40">
+                <span class="part-header">الجزء رقم (40):</span>
+                <button class="copy-button" onclick="copyPart('part-40')">نسخ</button>
+                <div class="original-text">
+Knowing how to deploy transaction processing, management information, decision
+ support, and special-purpose systems to help an organization achieve its goals is a key aspect
+ of information systems literacy.
+                </div>
+                <div class="translation-text">
+                    <span class="label">الترجمة:</span>
+                    — إن معرفة كيفية نشر **معالجة المعاملات (Transaction Processing)**، و**معلومات الإدارة (Management Information)**، و**دعم القرار (Decision Support)**، والأنظمة ذات الأغراض الخاصة لمساعدة المؤسسة على تحقيق أهدافها هو جانب أساسي من الإلمام بنظم المعلومات.
+                </div>
+            </div>
+
+            <div class="part" id="part-41">
+                <span class="part-header">الجزء رقم (41):</span>
+                <button class="copy-button" onclick="copyPart('part-41')">نسخ</button>
+                <div class="original-text">
+GLOBAL CHALLENGES IN INFORMATION SYSTEMS
+Changes in society as a result of increased international trade and cultural exchange, often
+ called globalization, have always had a significant impact on organizations and their
+ information systems.
+                </div>
+                <div class="translation-text">
+                    <span class="label">الترجمة:</span>
+                    — **التحديات العالمية في نظم المعلومات (GLOBAL CHALLENGES IN INFORMATION SYSTEMS)**<br>
+                    لطالما كان للتغيرات في المجتمع نتيجة لزيادة التجارة الدولية والتبادل الثقافي، والتي غالبًا ما تسمى **العولمة (Globalization)**، تأثير كبير على المؤسسات ونظم المعلومات الخاصة بها.
+                </div>
+            </div>
+
+            <div class="part" id="part-42">
+                <span class="part-header">الجزء رقم (42):</span>
+                <button class="copy-button" onclick="copyPart('part-42')">نسخ</button>
+                <div class="original-text">
+Today, people in remote areas can use the Internet to compete with and contribute to other
+ people, the largest corporations, and entire countries. These workers are empowered by high
+ speed Internet access, making the world flatter.
+                </div>
+                <div class="translation-text">
+                    <span class="label">الترجمة:</span>
+                    — اليوم، يمكن للأشخاص في المناطق النائية استخدام الإنترنت للمنافسة والمساهمة مع أشخاص آخرين، وأكبر الشركات، وبلدان بأكملها. يتم تمكين هؤلاء العمال من خلال الوصول إلى الإنترنت عالي السرعة، مما يجعل العالم أكثر تسطحًا.
+                </div>
+            </div>
+
+            <div class="part" id="part-43">
+                <span class="part-header">الجزء رقم (43):</span>
+                <button class="copy-button" onclick="copyPart('part-43')">نسخ</button>
+                <div class="original-text">
+In the Globalization 3.0 era, designing a new
+ airplane or computer can be separated into smaller subtasks and then completed by a person
+ or small group that can do the best job. These workers can be located in India, China, Russia,
+ Europe, and other areas of the world. The subtasks can then be combined or reassembled into
+ the complete design. This approach can be used to prepare tax returns, diagnose a patient's
+ medical condition, fix a broken computer, and many other tasks.
+                </div>
+                <div class="translation-text">
+                    <span class="label">الترجمة:</span>
+                    — في عصر العولمة 3.0، يمكن فصل تصميم طائرة جديدة أو حاسوب جديد إلى مهام فرعية أصغر ثم إكمالها بواسطة شخص أو مجموعة صغيرة يمكنها القيام بالعمل على أفضل وجه. يمكن أن يتواجد هؤلاء العمال في الهند والصين وروسيا وأوروبا ومناطق أخرى من العالم. يمكن بعد ذلك دمج المهام الفرعية أو إعادة تجميعها في التصميم الكامل. يمكن استخدام هذا النهج لإعداد الإقرارات الضريبية، وتشخيص حالة المريض الطبية، وإصلاح حاسوب معطل، والعديد من المهام الأخرى.
+                </div>
+            </div>
+
+            <div class="part" id="part-44">
+                <span class="part-header">الجزء رقم (44):</span>
+                <button class="copy-button" onclick="copyPart('part-44')">نسخ</button>
+                <div class="original-text">
+Today's information systems have led to greater globalization. High-speed Internet access and
+ networks that can connect individuals and organizations around the world create more
+ international opportunities. Global markets have expanded. People and companies can get
+ products and services from around the world, instead of around the corner or across town.
+ These opportunities, however, introduce numerous obstacles and issues, including challenges
+ involving culture, language, and many others.
+                </div>
+                <div class="translation-text">
+                    <span class="label">الترجمة:</span>
+                    — لقد أدت نظم المعلومات الحديثة إلى عولمة أكبر. إن الوصول إلى الإنترنت عالي السرعة والشبكات التي يمكن أن تربط الأفراد والمؤسسات في جميع أنحاء العالم تخلق المزيد من الفرص الدولية. توسعت الأسواق العالمية. يمكن للأفراد والشركات الحصول على المنتجات والخدمات من جميع أنحاء العالم، بدلاً من الحصول عليها من المنطقة المجاورة أو من المدينة. ومع ذلك، تقدم هذه الفرص العديد من العوائق والقضايا، بما في ذلك التحديات المتعلقة بالثقافة واللغة والعديد من التحديات الأخرى.
+                </div>
+            </div>
+
+            <div class="part" id="part-45">
+                <span class="part-header">الجزء رقم (45):</span>
+                <button class="copy-button" onclick="copyPart('part-45')">نسخ</button>
+                <div class="original-text">
+Cultural challenges. Countries and regional areas have their own cultures and customs
+ that can significantly affect individuals and organizations involved in global trade.
+                </div>
+                <div class="translation-text">
+                    <span class="label">الترجمة:</span>
+                    — **التحديات الثقافية (Cultural challenges).** تمتلك البلدان والمناطق الإقليمية ثقافاتها وعاداتها الخاصة التي يمكن أن تؤثر بشكل كبير على الأفراد والمؤسسات المشاركة في التجارة العالمية.
+                </div>
+            </div>
+
+            <div class="part" id="part-46">
+                <span class="part-header">الجزء رقم (46):</span>
+                <button class="copy-button" onclick="copyPart('part-46')">نسخ</button>
+                <div class="original-text">
+Language challenges. Language differences can make it difficult to translate exact
+ meanings from one language to another.
+                </div>
+                <div class="translation-text">
+                    <span class="label">الترجمة:</span>
+                    — **التحديات اللغوية (Language challenges).** يمكن أن تجعل الاختلافات اللغوية من الصعب ترجمة المعاني الدقيقة من لغة إلى أخرى.
+                </div>
+            </div>
+
+            <div class="part" id="part-47">
+                <span class="part-header">الجزء رقم (47):</span>
+                <button class="copy-button" onclick="copyPart('part-47')">نسخ</button>
+                <div class="original-text">
+Time and distance challenges. Time and distance issues can be difficult to overcome
+ for individuals and organizations involved with global trade in remote locations. Large
+ time differences make it difficult to talk to people on the other side of the world. With
+ long distance, it can take days to get a product, a critical part, or a piece of equipment
+ from one location to another location.
+                </div>
+                <div class="translation-text">
+                    <span class="label">الترجمة:</span>
+                    — **تحديات الوقت والمسافة (Time and distance challenges).** يمكن أن يكون من الصعب التغلب على قضايا الوقت والمسافة للأفراد والمؤسسات المشاركة في التجارة العالمية في المواقع البعيدة. تجعل الفروق الزمنية الكبيرة من الصعب التحدث مع الأشخاص في الجانب الآخر من العالم. مع المسافات الطويلة، قد يستغرق الأمر أيامًا للحصول على منتج، أو جزء بالغ الأهمية، أو قطعة من المعدات من موقع إلى موقع آخر.
+                </div>
+            </div>
+
+            <div class="part" id="part-48">
+                <span class="part-header">الجزء رقم (48):</span>
+                <button class="copy-button" onclick="copyPart('part-48')">نسخ</button>
+                <div class="original-text">
+Infrastructure challenges. High-quality electricity and water might not be available in
+ certain parts of the world. Telephone services, Internet connections, and skilled
+ employees might be expensive or not readily available.
+                </div>
+                <div class="translation-text">
+                    <span class="label">الترجمة:</span>
+                    — **تحديات البنية التحتية (Infrastructure challenges).** قد لا تتوفر الكهرباء والمياه عالية الجودة في أجزاء معينة من العالم. قد تكون خدمات الهاتف، ووصلات الإنترنت، والموظفون المهرة باهظة الثمن أو غير متوفرة بسهولة.
+                </div>
+            </div>
+
+            <div class="part" id="part-49">
+                <span class="part-header">الجزء رقم (49):</span>
+                <button class="copy-button" onclick="copyPart('part-49')">نسخ</button>
+                <div class="original-text">
+Currency challenges. The value of different currencies can vary significantly over
+ time, making international trade more difficult and complex.
+                </div>
+                <div class="translation-text">
+                    <span class="label">الترجمة:</span>
+                    — **تحديات العملة (Currency challenges).** يمكن أن تختلف قيمة العملات المختلفة بشكل كبير بمرور الوقت، مما يجعل التجارة الدولية أكثر صعوبة وتعقيدًا.
+                </div>
+            </div>
+
+            <div class="part" id="part-50">
+                <span class="part-header">الجزء رقم (50):</span>
+                <button class="copy-button" onclick="copyPart('part-50')">نسخ</button>
+                <div class="original-text">
+Product and service challenges. Traditional products that are physical or tangible,
+ such as an automobile or bicycle can be difficult to deliver to the global market.
+                </div>
+                <div class="translation-text">
+                    <span class="label">الترجمة:</span>
+                    — **تحديات المنتج والخدمة (Product and service challenges).** قد يكون من الصعب تسليم المنتجات التقليدية المادية أو الملموسة، مثل السيارة أو الدراجة، إلى السوق العالمية.
+                </div>
+            </div>
+
+            <div class="part" id="part-51">
+                <span class="part-header">الجزء رقم (51):</span>
+                <button class="copy-button" onclick="copyPart('part-51')">نسخ</button>
+                <div class="original-text">
+However, electronic products (e-products) and electronic services (e-services) can be
+ delivered to customers electronically, over the phone, through networks, through the
+ Internet, or by other electronic means. Software, music, books, manuals, and advice
+ can all be delivered globally and over the Internet.
+                </div>
+                <div class="translation-text">
+                    <span class="label">الترجمة:</span>
+                    — ومع ذلك، يمكن تسليم **المنتجات الإلكترونية (e-products)** و**الخدمات الإلكترونية (e-services)** للعملاء إلكترونيًا، عبر الهاتف، أو من خلال الشبكات، أو عبر الإنترنت، أو بأي وسائل إلكترونية أخرى. يمكن تسليم البرمجيات والموسيقى والكتب والأدلة والنصائح عالميًا وعبر الإنترنت.
+                </div>
+            </div>
+
+            <div class="part" id="part-52">
+                <span class="part-header">الجزء رقم (52):</span>
+                <button class="copy-button" onclick="copyPart('part-52')">نسخ</button>
+                <div class="original-text">
+Technology transfer issues. Most governments don't allow certain military-related
+ equipment and systems to be sold to some countries. Even so, some believe that
+ foreign companies are stealing intellectual property, trade secrets, and copyrighted
+ materials, and counterfeiting products and services.
+                </div>
+                <div class="translation-text">
+                    <span class="label">الترجمة:</span>
+                    — **قضايا نقل التكنولوجيا (Technology transfer issues).** لا تسمح معظم الحكومات ببيع بعض المعدات والأنظمة المتعلقة بالجيش لبعض البلدان. ومع ذلك، يعتقد البعض أن الشركات الأجنبية تسرق الملكية الفكرية والأسرار التجارية والمواد المحمية بحقوق النشر، وتقوم بتزوير المنتجات والخدمات.
+                </div>
+            </div>
+
+            <div class="part" id="part-53">
+                <span class="part-header">الجزء رقم (53):</span>
+                <button class="copy-button" onclick="copyPart('part-53')">نسخ</button>
+                <div class="original-text">
+State, regional, and national laws. Each state, region, and country has a set of laws
+ that must be obeyed by citizens and organizations operating in the country. These laws
+ can deal with a variety of issues, including trade secrets, patents, copyrights,
+ protection of personal or financial data, privacy, and much more.
+                </div>
+                <div class="translation-text">
+                    <span class="label">الترجمة:</span>
+                    — **القوانين الحكومية والإقليمية والوطنية (State, regional, and national laws).** لدى كل ولاية ومنطقة وبلد مجموعة من القوانين التي يجب على المواطنين والمؤسسات العاملة في البلد الالتزام بها. يمكن أن تتعامل هذه القوانين مع مجموعة متنوعة من القضايا، بما في ذلك الأسرار التجارية، وبراءات الاختراع، وحقوق النشر، وحماية البيانات الشخصية أو المالية، والخصوصية، وغير ذلك الكثير.
+                </div>
+            </div>
+
+            <div class="part" id="part-54">
+                <span class="part-header">الجزء رقم (54):</span>
+                <button class="copy-button" onclick="copyPart('part-54')">نسخ</button>
+                <div class="original-text">
+Laws restricting how
+ data enters or exits a country are often called trans-border data-flow laws. Keeping
+ track of these laws and incorporating them into the procedures and computer systems
+ of multinational and transnational organizations can be very difficult and time
+ consuming, requiring expert legal advice.
+                </div>
+                <div class="translation-text">
+                    <span class="label">الترجمة:</span>
+                    — غالبًا ما تسمى القوانين التي تقيد كيفية دخول البيانات إلى بلد أو خروجها منه بقوانين **تدفق البيانات عبر الحدود (Trans-border Data-flow Laws)**. يمكن أن يكون تتبع هذه القوانين ودمجها في الإجراءات وأنظمة الحاسوب للمنظمات متعددة الجنسيات وعابرة للحدود صعبًا للغاية ومستهلكًا للوقت، ويتطلب استشارة قانونية متخصصة.
+                </div>
+            </div>
+
+            <div class="part" id="part-55">
+                <span class="part-header">الجزء رقم (55):</span>
+                <button class="copy-button" onclick="copyPart('part-55')">نسخ</button>
+                <div class="original-text">
+◆ Trade agreements. Countries often enter into trade agreements with each other. The
+ North American Free Trade Agreement (NAFTA) and the Central American Free Trade
+ Agreement (CAFTA) are examples. The European Union (EU) is another example of a
+ group of countries with an international trade agreement. The EU is a collection of
+ mostly European countries that have joined together for peace and prosperity.
+                </div>
+                <div class="translation-text">
+                    <span class="label">الترجمة:</span>
+                    — ◆ **الاتفاقيات التجارية (Trade Agreements).** غالبًا ما تدخل البلدان في اتفاقيات تجارية مع بعضها البعض. يعد اتفاقية التجارة الحرة لأمريكا الشمالية (**NAFTA**) واتفاقية التجارة الحرة لأمريكا الوسطى (**CAFTA**) أمثلة. **الاتحاد الأوروبي (European Union - EU)** هو مثال آخر لمجموعة من البلدان التي لديها اتفاقية تجارية دولية. الاتحاد الأوروبي هو مجموعة من البلدان الأوروبية في الغالب التي انضمت معًا من أجل السلام والازدهار.
+                </div>
+            </div>
+
+        </div>
+
+               <p class="note">تم بحمد الله الانتهاء من أول محاضرة</p>
+    </div>
+
+    <script>
+        function copyPart(partId) {
+            const partElement = document.getElementById(partId);
+            const originalText = partElement.querySelector('.original-text').innerText.trim();
+            // نأخذ نص الترجمة ونزيل منه وسم "الترجمة:"
+            const translationText = partElement.querySelector('.translation-text').innerText.trim().replace('الترجمة:', '').trim();
+            const partNumber = partElement.querySelector('.part-header').innerText.trim();
+
+            const textToCopy = `
+${partNumber}
+
+— النص الأصلي (بالإنجليزية)
+${originalText}
+الترجمة:
+
+— الترجمة الكاملة إلى العربية (دون اختصار)
+${translationText}
+            `.trim();
+
+            // استخدام واجهة برمجة تطبيقات الحافظة للكتابة فيها
+            navigator.clipboard.writeText(textToCopy).then(() => {
+                // تغيير نص الزر لفترة وجيزة للإشارة إلى النجاح
+                const button = partElement.querySelector('.copy-button');
+                const originalText = button.innerText;
+                button.innerText = 'تم النسخ!';
+                setTimeout(() => {
+                    button.innerText = originalText;
+                }, 1500);
+            }).catch(err => {
+                console.error('فشل في النسخ:', err);
+                alert('فشل في النسخ التلقائي. يرجى محاولة النسخ يدويًا.');
+            });
+        }
+    </script>
+</body>
+</html>
